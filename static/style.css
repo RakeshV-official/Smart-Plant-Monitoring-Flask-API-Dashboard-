@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 40px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0, 255, 170, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #00ffcc;
+    text-shadow: 0 0 15px #00ffcc;
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    font-size: 18px;
+    border: 1px solid rgba(0, 255, 170, 0.4);
+    box-shadow: 0 0 15px rgba(0, 255, 170, 0.3);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+button {
+    padding: 12px 25px;
+    margin: 15px 10px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.4s ease;
+}
+
+.on-btn {
+    background: linear-gradient(45deg, #00ffcc, #00ccff);
+    color: black;
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.off-btn {
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    color: white;
+    box-shadow: 0 0 20px #ff416c;
+}
+
+button:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}

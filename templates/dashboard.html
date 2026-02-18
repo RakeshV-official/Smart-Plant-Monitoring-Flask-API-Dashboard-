@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Plant Monitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌱 FUTURE PLANT AI</h2>
+
+    <div class="card">
+        🌿 Soil Moisture: <strong>{{ soil }}%</strong>
+    </div>
+
+    <div class="card">
+        🌡 Temperature: <strong>{{ temp }}°C</strong>
+    </div>
+
+    <div class="card">
+        💧 Water Level: <strong>{{ water }}%</strong>
+    </div>
+
+    <button class="on-btn" onclick="controlPump('ON')">⚡ Pump ON</button>
+    <button class="off-btn" onclick="controlPump('OFF')">🛑 Pump OFF</button>
+</div>
+
+<script>
+function controlPump(status) {
+    fetch("/pump", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ status: status })
+    })
+    .then(response => response.json())
+    .then(data => alert("System: " + data.message));
+}
+</script>
+
+</body>
+</html>
